@@ -18,6 +18,6 @@ Depends: R (>= 3.5.0), TraMineR (>= 2.2-5)
 Imports: grDevices, graphics, stats, survival, cluster, RColorBrewer, colorspace, doParallel, parallel, foreach, parallelly
 Description: Collection of ancillary functions and utilities to be used in conjunction with the 'TraMineR' package for sequence data exploration. Includes, among others, specific functions such as state survival plots, position-wise group-typical states, dynamic sequence indicators, and dissimilarities between event sequences. Also includes contributions by non-members of the TraMineR team such as methods for polyadic data and for the comparison of groups of sequences.
 License: GPL (>= 2)
-URL: http://traminer.unige.ch/
+URL: http://traminer.unige.ch/, https://traminer.github.io/TraMineRextras/
 Encoding: UTF-8
 Maintainer: Gilbert Ritschard <gilbert.ritschard@unige.ch>

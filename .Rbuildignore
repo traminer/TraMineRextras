@@ -7,7 +7,3 @@
 ^\.Rhistory$
 ^package$
 ^scripts$
-^_pkgdown\.yml$
-^docs$
-^pkgdown$
-^\.github$
